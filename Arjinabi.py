@@ -5,3 +5,16 @@ print("arjin abi ne zaman bisiklet turu atıyoruz şehir içinde özellikle arab
 print("arjin abi sanırım git anlıyorum ama anlamamışta olabilirim bakalım")
 
 print("arjin abi çay içelim mi ")
+
+number = 0
+
+if number > 23:
+    print(number)
+else:
+    print("sayınız 23ten küçük")
+#böyle yapılıyormuş bu commentler hashtag kullanarak
+
+
+
+name = "Arjin abi"
+print(name)
