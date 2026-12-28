@@ -18,3 +18,5 @@ else:
 
 name = "Arjin abi"
 print(name)
+
+print("şimdi bunun kodu bozmuş bişi olduğunu varsayalım")
