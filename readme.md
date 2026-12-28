@@ -1,0 +1,1 @@
+arjin abi nasısın iyisindir bence iyisindir nabıyon
